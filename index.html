@@ -1,29 +1,145 @@
-<!DOCTYPE html>
-<html lang="hu">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Simple Weblap</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body> 
-    <nav>
-      <ul>
-        <li><button onclick="loadPdf('ZH.pdf')">Menedzsment</button></li>
-        <li><button onclick="loadPdf('menedzsment.pdf')">Menedzsment alapvetések</button></li>
-        <li><button onclick="loadPdf('fuzet.pdf')">Menedzsment füzet</button></li>
-        <li><button onclick="loadPdf('web1.txt')">WEB 1 tábla</button></li>
-        <li><button onclick="loadPdf('web2.txt')">WEB 2 tábla</button></li>
-        <li><button onclick="loadPdf('ZH_vizual_puska.pdf')">Vizuális prog</button></li>
-        <li><button onclick="loadPdf('szoftpuska.pdf')">SzoftTech</button></li>
-        <li><button onclick="loadPage('')">Perifériák</button></li>
-      </ul>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="László Horváth — Python, SQL and data engineering portfolio. Data quality, transformation and automation.">
+  <title>László Horváth — Data Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="László Horváth home"><span class="brand-mark">LH</span><span> László Horváth</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#work">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
     </nav>
+  </header>
 
-    <main>
-      <div id="content" class="prewrap">Válassz egy oldalt a menüből...</div>
-    </main>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PYTHON · SQL · DATA ENGINEERING</div>
+        <h1>Making data<br><em>useful.</em></h1>
+        <p class="hero-lead">I work with data, databases and code — turning messy inputs into reliable, structured information.</p>
+        <p class="hero-sub">Experienced software developer and IT educator, now focused on data engineering, data quality and practical automation.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore projects <span>↓</span></a>
+          <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract data pipeline illustration">
+        <div class="visual-label">DATA WORKFLOW <span>01 — 04</span></div>
+        <div class="pipeline">
+          <div class="pipe-node"><span class="node-icon">▤</span><div><b>RAW DATA</b><small>CSV · JSON · SQL</small></div><i>01</i></div>
+          <div class="pipe-line"></div>
+          <div class="pipe-node active"><span class="node-icon">⌕</span><div><b>PROFILE & VALIDATE</b><small>Quality checks · NULLs · Duplicates</small></div><i>02</i></div>
+          <div class="pipe-line"></div>
+          <div class="pipe-node"><span class="node-icon">⌘</span><div><b>TRANSFORM</b><small>Python · SQL · dbt</small></div><i>03</i></div>
+          <div class="pipe-line"></div>
+          <div class="pipe-node"><span class="node-icon">▥</span><div><b>DELIVER</b><small>Clean data · Useful outputs</small></div><i>04</i></div>
+        </div>
+        <div class="visual-foot"><span>FROM RAW TO RELIABLE</span><span class="status-dot">● BUILDING</span></div>
+      </div>
+      <div class="hero-index">BASED IN HUNGARY <span>·</span> WORKING REMOTELY</div>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <section class="ticker" aria-label="Technologies">
+      <div class="ticker-inner"><span>PYTHON</span><b>✳</b><span>SQL</span><b>✳</b><span>DUCKDB</span><b>✳</b><span>POSTGRESQL</span><b>✳</b><span>DBT</span><b>✳</b><span>DATA QUALITY</span><b>✳</b><span>AUTOMATION</span></div>
+    </section>
+
+    <section class="section wrap" id="work">
+      <div class="section-heading">
+        <div><div class="eyebrow">SELECTED WORK / 01</div><h2>Projects &<br><em>experiments.</em></h2></div>
+        <p>Practical work built around real data problems. Each case study explains the input, the challenge, the approach and the outcome.</p>
+      </div>
+      <article class="project-card featured">
+        <div class="project-art art-data">
+          <div class="art-top"><span>CASE STUDY 001</span><span>IN PROGRESS</span></div>
+          <div class="data-grid">
+            <div class="data-col"><small>SOURCE</small><strong>RAW</strong><span>MotherDuck</span></div><div class="data-arrow">→</div>
+            <div class="data-col selected"><small>ANALYSIS</small><strong>DQ</strong><span>DuckDB</span></div><div class="data-arrow">→</div>
+            <div class="data-col"><small>OUTPUT</small><strong>...</strong><span>Clean model</span></div>
+          </div>
+          <div class="art-bottom"><span>DATA QUALITY ANALYSIS</span><span>SQL / DUCKDB</span></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta"><span>01 / DATA QUALITY</span><span class="tag">ONGOING</span></div>
+          <h3>Profiling a real-world dataset</h3>
+          <p>Exploring a substantial dataset with DuckDB: inspecting structure, measuring missing values, identifying data-quality issues and documenting findings before changing the source data.</p>
+          <div class="project-stack"><span>DuckDB</span><span>SQL</span><span>MotherDuck</span><span>Data profiling</span></div>
+          <p class="project-note">The case study will be expanded with the cleaning process, validation rules and final outputs as the work progresses.</p>
+          <a class="text-link" href="https://github.com/horvathlaszlo072" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="small-project">
+          <div class="mini-art"><span class="mini-code">01</span><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div><span class="mini-caption">CSV → CLEAN DATA</span></div>
+          <div class="project-meta"><span>02 / DATA CLEANING</span><span class="tag muted">PLANNED</span></div>
+          <h3>Multi-file data cleaning</h3>
+          <p>A repeatable workflow for inspecting, standardising and combining CSV or Excel files.</p>
+          <span class="project-stack"><span>Python</span><span>SQL</span><span>CSV</span></span>
+        </article>
+        <article class="small-project">
+          <div class="mini-art mini-terminal"><span class="terminal-dot">● ● ●</span><pre>$ python pipeline.py
+[1] load source
+[2] validate rows
+[3] write results
+✓ complete</pre></div>
+          <div class="project-meta"><span>03 / AUTOMATION</span><span class="tag muted">PLANNED</span></div>
+          <h3>Repeatable data import</h3>
+          <p>A small Python pipeline to move data from external files or APIs into a database with checks.</p>
+          <span class="project-stack"><span>Python</span><span>PostgreSQL</span><span>API</span></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="wrap section">
+        <div class="section-heading">
+          <div><div class="eyebrow">WHAT I CAN HELP WITH / 02</div><h2>Practical data<br><em>solutions.</em></h2></div>
+          <p>Focused, clearly scoped tasks for teams that need their data to be cleaner, more consistent or easier to work with.</p>
+        </div>
+        <div class="service-list">
+          <div class="service-row"><span class="service-number">01</span><div><h3>CSV & Excel data cleaning</h3><p>Standardising columns and formats, identifying duplicates, handling missing values and preparing files for further use.</p></div><span class="service-arrow">↗</span></div>
+          <div class="service-row"><span class="service-number">02</span><div><h3>SQL data quality checks</h3><p>Profiling tables, checking NULLs and duplicates, validating relationships and documenting data issues.</p></div><span class="service-arrow">↗</span></div>
+          <div class="service-row"><span class="service-number">03</span><div><h3>Python data processing</h3><p>Automating repetitive file processing, combining datasets and creating repeatable data workflows.</p></div><span class="service-arrow">↗</span></div>
+          <div class="service-row"><span class="service-number">04</span><div><h3>Database & ETL tasks</h3><p>Importing structured data into databases and building practical transformations with SQL and Python.</p></div><span class="service-arrow">↗</span></div>
+        </div>
+        <p class="scope-note">Every project starts with a clear scope: input files, expected output, validation rules and delivery format.</p>
+      </div>
+    </section>
+
+    <section class="section wrap about-section" id="about">
+      <div class="about-mark">LH<span>DATA / ENGINEERING</span></div>
+      <div class="about-copy">
+        <div class="eyebrow">A BIT ABOUT ME / 03</div>
+        <h2>Experience in software.<br><em>Focus on data.</em></h2>
+        <p>I am an IT educator and software developer with a background in programming, databases and application development. Over the years, I have worked with technologies including Python, Django, Flask, C#, SQL and web development.</p>
+        <p>My current professional focus is data engineering: understanding source data, assessing its quality, transforming it and building reliable workflows. I value clear problem definitions, transparent processes and results that can be checked.</p>
+        <div class="principles"><span>01 / Understand the data</span><span>02 / Make quality visible</span><span>03 / Build repeatable solutions</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-inner">
+        <div class="eyebrow">HAVE A DATA PROBLEM? / 04</div>
+        <h2>Let's make your<br><em>data work.</em></h2>
+        <p>Have a CSV that needs cleaning, a dataset that needs checking, or a repetitive process worth automating? Tell me what you are trying to achieve.</p>
+        <a class="button button-light" href="mailto:YOUR_EMAIL@example.com?subject=Data%20project%20enquiry">Start a conversation <span>↗</span></a>
+        <div class="contact-links"><a href="https://github.com/horvathlaszlo072" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>Hungary · Remote</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">LH</span><span>László Horváth</span></a><span>© <span id="year"></span> · Built with HTML & CSS</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
 </html>
